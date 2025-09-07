@@ -116,14 +116,11 @@ def main() -> None:
     import os, logging
 
     configure_logging("error.log")
-    logging.getLogger("assignment2").error("TEST LOG LINE")
-    print("Log path:", os.path.abspath("error.log"))
 
 # Process data into dict
 
     personData = processData(csv_text)
     
-    print(f"Loaded {len(personData)} valid records.")
 
 # Interactive lookup
 
